@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library - Smart School Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { font-family: Arial, sans-serif; padding-top: 70px; }
+    .section-card { margin-bottom: 30px; border: 2px solid #6A0DAD; border-radius: 10px; padding: 20px; text-align: center; transition: transform 0.3s; }
+    .section-card:hover { transform: scale(1.05); }
+    .section-card h5 { color: #6A0DAD; }
+    footer { background-color: #f1f1f1; padding: 20px; text-align: center; margin-top: 40px; color: #6A0DAD; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Smart School Hub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="library.html">Library</a></li>
+          <li class="nav-item"><a class="nav-link" href="videos.html">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="qa.html">Q&A</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Banner -->
+  <div class="banner" style="background-color:#6A0DAD; color:white; padding:80px 20px; text-align:center;">
+    <h1>Library</h1>
+    <p>Explore all books and summaries for WE School subjects</p>
+     <a href="index.html" class="btn btn-primary btn-lg">Know more </a>
+  </div>
+
+  <!-- Books Section -->
+  <div class="container my-5">
+    <div class="row d-flex justify-content-center mb-4">
+      <h2 class="text-center text-primary fw-bold pb-4">Our BOOKS for All Subjcts</h2>
+      <div class="col-md-2 me-1 mb-2">
+<div class="dropdown">
+  <button
+    class="btn btn-outline-primary dropdown-toggle"
+    type="button"
+    id="triggerId"
+    data-bs-toggle="dropdown"
+    aria-haspopup="true"
+    aria-expanded="false"
+  >
+    Department
+  </button>
+  <div class="dropdown-menu" aria-labelledby="triggerId">
+    <h6 class="dropdown-item">Network</h6>
+    <a class="dropdown-item" href="#">Digital Art</a>
+            <a class="dropdown-item" href="#">Programming</a>
+        <a class="dropdown-item " href="#">telecomunication</a>
+    <a class="dropdown-item" href="#">AI &Data Analysis</a>
+  </div>
+</div>
+      </div>
+      <div class="col-md-2  me-5 mb-2">
+<div class="dropdown">
+  <button
+    class="btn btn-outline-primary dropdown-toggle"
+    type="button"
+    id="triggerId"
+    data-bs-toggle="dropdown"
+    aria-haspopup="true"
+    aria-expanded="false"
+  >
+  Cultural Material
+  </button>
+  <div class="dropdown-menu" aria-labelledby="triggerId">
+    <h6 class="dropdown-item">Arabic</h6>
+    <a class="dropdown-item" href="#">Economy</a>
+            <a class="dropdown-item" href="#">Religion</a>
+        <a class="dropdown-item " href="#">Social Studies</a>
+    <a class="dropdown-item" href="#">National Eduction</a>
+  </div>
+</div>
+      </div>
+      <div class="col-md-2 mb-2">
+<div class="dropdown">
+  <button
+    class="btn btn-outline-primary dropdown-toggle"
+    type="button"
+    id="triggerId"
+    data-bs-toggle="dropdown"
+    aria-haspopup="true"
+    aria-expanded="false"
+  >
+    Academic Materials
+  </button>
+  <div class="dropdown-menu" aria-labelledby="triggerId">
+    <h6 class="dropdown-item">English</h6>
+    <a class="dropdown-item" href="#">Mathematics</a>
+            <a class="dropdown-item" href="#">Physics</a>
+        <a class="dropdown-item " href="#">Technical Drawing</a>
+    <a class="dropdown-item" href="#">ICT</a>
+  </div>
+</div>
+      </div>
+    </div>
+
+
+
+    
+    <div class="row d-flex justify-content-between gap-1">
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/arabic.jpeg" alt="Arabic" />
+          <div class="card-body">
+            <h4 class="card-title">Arabic Book Grade 1,2,3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/religon.jpeg" alt="Religon" />
+          <div class="card-body">
+            <h4 class="card-title">Religon Book Grade 1,2,3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/english.jpeg" alt="English" />
+          <div class="card-body">
+            <h4 class="card-title">English Book Grade 1,2,3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="row d-flex justify-content-between gap-1">
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/prog.jpeg" alt="Programming" />
+       <div class="card-body">
+            <h4 class="card-title">Programming Book Grade 2,3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/economy.jpeg" alt="economy" />
+          <div class="card-body">
+            <h4 class="card-title">economy Book Grade 3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/physics.jpeg" alt="Phtsics" />
+          <div class="card-body">
+            <h4 class="card-title">Phtsics Book Grade 1,2,3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="row d-flex justify-content-between gap-1">
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/mathmatic.jpeg" alt="mathmatic" />
+       <div class="card-body">
+            <h4 class="card-title">mathmatic Book Grade 1,2,3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/sum english.jpeg" alt="summary english" />
+          <div class="card-body">
+            <h4 class="card-title">summary english Book Grade1,2, 3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+      <div class="col-md-3 section-card">
+        <div
+          class="card" 
+        >
+          <img class="card-img-top " src="./assets/images/sum physics.jpeg" alt="Phtsics" />
+          <div class="card-body">
+            <h4 class="card-title"> sumary Phtsics Book Grade 1,2,3</h4>
+            <button class="btn btn-primary">Upload Book</button>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="row d-flex  justify-content-center  align-items-center">
+      <div class="text-center">
+        <button class="btn btn-primary m-auto ">Show All Books</button>
+      </div>
+    </div>
+  </div>
+
+   <!-- Footer -->
+ <footer class="footer">
+    <div class="footer-content">
+        <h3>WE Schools</h3>
+        <p>WE School for Applied Technology</p>
+        <p>Nass Academy</p>
+
+        <div class="social-icons">
+            <a href="https://www.facebook.com/share/1C2YLHpLyz/"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/company/weappliedtechnologyschools/"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/weappliedtechnologyschools?igsh=MXhkc2Z6djlzOXM5MA=="><i class="fab fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            © 2025 We Schools. All rights reserved.
+        </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

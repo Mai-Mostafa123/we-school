@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Smart School Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .about-section { margin-bottom: 40px; padding: 30px; border: 2px solid blue; border-radius: 10px; }
+    .about-section h3 { color: blue }
+    footer { background-color: #f1f1f1; padding: 20px; text-align: center; margin-top: 40px; color: #6A0DAD; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"> <img src="./assets/images/logo.png" alt="" class="logo"> WE School</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="library.html">Library</a></li>
+          <li class="nav-item"><a class="nav-link" href="videos.html">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="qa.html">Q&A</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Banner -->
+  <div class="banner">
+    <h1 class="fw-bold display-4">About <span>WE</span> School</h1>
+    <p>Learn more about our school, courses, and specialties</p>
+        <a href="index.html" class="btn btn-outline-primary text-light rounded-4 btn-lg">Back To Home </a>
+  </div>
+  <!-- About Content -->
+  <div class="container my-5">
+<div class="row">
+  <div class="col-md-6">
+    <img src="./assets/images/we.jpeg" class="img-fluid image rounded-3" alt="">
+  </div>
+  <div class="col-md-6 mt-5" style="color:blue;">
+    <p>
+      WE Schools aim to prepare a new generation of skilled technical professionals ready for the demands of the telecommunications and IT sectors. They focus on combining academic knowledge with practical experience, fostering innovation and problem-solving skills. The schools provide a modern learning environment supported by advanced technology. Students are empowered to develop both technical expertise and soft skills, ensuring they are career-ready.
+    </p>
+    <a href="./assets/images/video1.mp4" class="btn  btn-outline-primary rounded-5 butt" style="margin:0 140px; ">Know More</a>
+  </div>
+</div>
+     
+    </div> 
+  </div>
+<!-- end container -->
+ <div class="container mt-5">
+  <div class="row">
+    <section id="specialties-section" class="container my-5">
+  <h2 class="text-center mb-4 text-primary"> Avilable Department</h2>
+  <div class="row" id="specialties-container">
+    <!-- البطاقات ستُضاف هنا عبر JS -->
+  </div>
+</section>
+
+<script>
+  // بيانات التخصصات (يمكنك تعديلها)
+  const specialties = [
+    {
+      name: "AI",
+      title: "Artificall intelegence department ",
+    },
+    {
+      name: "Data analysis",
+      title : "Data Analysis department"
+    },
+    {
+      name: "Proramming",
+      title: "Web development"
+    },{
+      name:"twlecomunication",
+      title:"Cameras And fiber cable"
+    },
+    {
+      name:'network',
+      title:'Suber Security'
+    }
+
+  ];
+
+  // دالة لإنشاء البطاقات
+  function renderSpecialties() {
+    const container = document.getElementById('specialties-container');
+    specialties.forEach(specialty => {
+      const card = document.createElement('div');
+      card.className = 'col-md-4 mb-4';
+      card.innerHTML = `
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">${specialty.name}</h5>
+
+            <p class="card-text">${specialty.title}</p>
+            <button class="btn btn-primary" onclick="showDetails('${specialty.name}', '${specialty.code}', '${specialty.title}')"> Show details</button>
+          </div>
+        </div>
+      `;
+      container.appendChild(card);
+    });
+  }
+
+  // دالة لعرض تفاصيل إضافية (مثال بسيط باستخدام alert، يمكن استبدالها بـ modal)
+  function showDetails(name, code, title) {
+    alert(`التخصص: ${name}\nالكود: ${code}\nالعنوان: ${title}`);
+  }
+
+  // استدعاء الدالة عند تحميل الصفحة
+  document.addEventListener('DOMContentLoaded', renderSpecialties);
+</script>
+
+<style>
+  /* تخصيص إضافي إذا أردت (اختياري) */
+  .card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+  }
+</style>
+  </div>
+  </div>
+  
+ </div>
+ <footer class="footer">
+    <div class="footer-content">
+        <h3>WE Schools</h3>
+        <p>WE School for Applied Technology</p>
+        <p>Nass Academy</p>
+
+        <div class="social-icons">
+            <a href="https://www.facebook.com/share/1C2YLHpLyz/"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/company/weappliedtechnologyschools/"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/weappliedtechnologyschools?igsh=MXhkc2Z6djlzOXM5MA=="><i class="fab fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            © 2025 We Schools. All rights reserved.
+        </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
